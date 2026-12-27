@@ -26,6 +26,12 @@ Quando encontrar uma solução adequada, o Universal Disc deverá verificar seus
 
 É importante destacar que ler um disco não significa necessariamente conseguir identificar, reconstruir ou executar o jogo nele armazenado. Cada plataforma possui características técnicas próprias, e nem todos os jogos possuem projetos compatíveis com computadores.
 
+## Capturas de tela
+
+### Interface principal — versão 0.3
+
+![Interface principal do Universal Disc](assets/screenshots/universal-disc-v0.3.png)
+
 ## Visão e funcionamento
 
 A visão oficial do Universal Disc é desenvolver uma plataforma que:
