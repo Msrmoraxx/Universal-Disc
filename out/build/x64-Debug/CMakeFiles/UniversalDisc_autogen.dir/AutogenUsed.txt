@@ -1,2 +1,0 @@
-moc:11ecf6c8e43fee506ea776ecb137b5dd3d7dbbfdb15d7f96d1959942481a8ba4
-uic:b50cbf32e9a055043fd9d64ce32d7c098fbedb1ca2b01c4b6fa2a3ccdcd3f30c
