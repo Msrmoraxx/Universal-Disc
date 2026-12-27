@@ -1,0 +1,37 @@
+# Build
+build/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+build.ninja
+.ninja_*
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.user
+*.pdb
+*.ilk
+
+# Executáveis e bibliotecas
+*.exe
+*.dll
+*.lib
+*.obj
+*.exp
+
+# Qt
+*.pro.user
+*.qmlc
+*.jsc
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
+
+# Arquivos temporários
+*.tmp
+*.log
